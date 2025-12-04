@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Gemerald</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">GEMERALD</div>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="new-arrivals.html">New Arrival</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <nav class="dropdown-nav" id="dropdown-nav" hidden>
+            <a href="index.html">Home</a>
+            <a href="new-arrivals.html">New Arrival</a>
+            <a href="products.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <section class="page-hero">
+        <center><h1>About Gemerald</h1></center>
+        <center><p>Discover our mission, vision, and how we serve our customers worldwide.</p></center>
+    </section>
+    <section class="page-content">
+       <h2>About Our Company</h2>
+        <p>Gemerald was founded with a simple purpose: to create innovative, reliable, and beautifully designed products that improve everyday life. We believe technology should feel intuitive, enhance comfort, and help people accomplish more with less stress. Our team combines forward-thinking design, responsible manufacturing, 
+            and a deep focus on user needs to bring ideas to life in meaningful ways.From our earliest prototypes to our latest product releases, we are driven by curiosity and a commitment to solving real-world problems. Every decision from materials and sustainability to features and user experience is shaped by our dedication to quality, transparency, and long-term customer trust.
+            Today, Gemerald serves customers across the country with products that blend performance, style, and functionality. Whether you're upgrading your home, improving your workflow, or enhancing your lifestyle, we are here to help you go further with tools you can depend on every day.
+        </p> 
+        <h2>Our Mission</h2>
+         <p>Our mission is to design and deliver high-quality, innovative products that simplify everyday life while inspiring confidence, creativity, and productivity. We strive to exceed customer expectations through exceptional craftsmanship, 
+            thoughtful engineering, and a commitment to sustainable practices. By listening to our customers, embracing new technologies, and continuously refining our processes, we aim to create meaningful solutions that make life easier, more efficient, 
+            and more enjoyable. Above all, our mission is grounded in integrity, excellence, and the promise of long-lasting value.</p>
+        <h2>Our Vision</h2>
+        <p>Our vision is to become a leading global brand known for transforming modern living through purposeful innovation. We aim to create a world where technology and design seamlessly work together to improve comfort, efficiency, and well-being for people everywhere. We envision expanding our reach, growing our product line, and inspiring
+             new standards in sustainability, user-centered design, and product reliability. As we continue to grow, our vision is to remain a trusted partner that empowers customers to live smarter, work better, and experience the future with confidence.</p>
+        <h2>Our Business Goals</h2>
+        <ul>
+            <li><p>Deliver high-quality jewelry at fair prices.</p></li>
+            <li><p>Innovate with new designs and collections regularly.</p></li>
+            <li><p>Provide exceptional customer support.</p></li>
+            <li><p>Expand our digital presence and global reach.</p></li>
+            <li><p>Lead with sustainable and ethical sourcing.</p></li>
+        </ul>
+    </section>
+
+    <!-- Store Finder -->
+    <section class="store-finder">
+        <div class="gold-divider"></div>
+        <center><h2>Find a Store Near You</h2></center>
+        <center><p>Use our store locator to find the nearest Gemerald store:</p></center>
+        <center><form action="store-locator.html" method="get">
+            <label for="zip">Enter your ZIP code:</label>
+            <input type="text" id="zip" name="zip" placeholder="e.g., 90210">
+            <button type="submit">Find Stores</button>
+        </form>
+        <p>Or view our <a href="store-locator.html">full store list</a>.</p>
+    </section>
+    <footer>
+        <div class="footer-container">
+             <div class="footer-column">
+                <h3>Shop</h3>
+                <a href="products.html">All Jewelry</a>
+                <a href="products.html">Bracelets</a>
+                <a href="products.html">Earrings</a>
+                <a href="products.html">Necklaces</a>
+                <a href="products.html">Rings</a>
+            </div>
+            <div class="footer-column">
+                <h3>Resources</h3>
+                <a href="support.html">Shipping</a>
+                <a href="support.html">FAQ</a>
+                <a href="support.html">Size Guide</a>
+                <a href="support.html">Check Order Status</a>
+            </div>
+            <div class="footer-middle">
+                <div class="footer-logo">GEMERALD</div>
+                <p>© All Rights Reserved. 2025 Gemerald</p>
+            </div>
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <a href="about.html">About Gemerald</a>
+                <a href="about.html">Store Finder</a>
+                <a href="about.html">Site Map</a>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <a href="contact.html">Social Media</a>
+                <a href="contact.html">Location</a>
+                <a href="contact.html">Email Form</a>
+                <a href="contact.html">Customer Services</a>
+            </div>
+        </div>
+        <div class="socials">
+            <a href="#"><img src="icons/facebook.png" alt=""></a>
+            <a href="#"><img src="icons/instagram.png" alt=""></a>
+            <a href="#"><img src="icons/twitter.png" alt=""></a>
+            <a href="#"><img src="icons/pinterest.png" alt=""></a>
+        </div>
+    </footer>
+ <script>
+    (function(){
+        const hamburger = document.getElementById('hamburger');
+        const dropdown = document.getElementById('dropdown-nav');
+
+        // Toggle by click
+        hamburger.addEventListener('click', () => {
+            const expanded = hamburger.classList.toggle('active');
+            // use aria-expanded and hidden attribute for accessibility
+            hamburger.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+            if (dropdown.classList.toggle('open')) {
+                dropdown.hidden = false;
+            } else {
+                // add small timeout for smoother collapse if desired (keeps instantly hidden)
+                dropdown.hidden = true;
+            }
+        });
+        // Allow Enter / Space to toggle when hamburger focused
+        hamburger.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                hamburger.click();
+            }
+        });
+    })();
+    </script>
+</body>
+</html>

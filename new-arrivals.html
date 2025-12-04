@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Arrivals | Gemerald</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">GEMERALD</div>
+
+     <div class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" role="button" tabindex="0">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="new-arrivals.html">New Arrival</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <!-- Dropdown Navigation (for mobile/tablet) -->
+        <nav class="dropdown-nav" id="dropdown-nav" aria-label="Mobile navigation" hidden>
+            <a href="index.html">Home</a>
+            <a href="new-arrivals.html">New Arrival</a>
+            <a href="products.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<section class="page-hero">
+    <center><h1>New Arrivals</h1></center>
+</section>
+<section class="page-content">
+    <center><p>Explore our latest designs, handcrafted for elegance and timeless beauty.</p></center>
+</section>
+<section class="product-grid page-content">
+    <div class="product-card">
+        <img src="images/Necklace.png">
+        <h3>Emerald Necklace</h3>
+        <p class="price">$120.00</p>
+    </div>
+    <div class="product-card">
+        <img src="images/Bracelet.png">
+        <h3>Golden Gem Bracelet</h3>
+        <p class="price">$89.00</p>
+    </div>
+    <div class="product-card">
+        <img src="images/Earrings.png">
+        <h3>Diamond Drop Earrings</h3>
+        <p class="price">$150.00</p>
+    </div>
+    <div class="product-card">
+        <img src="images/Ring.png">
+        <h3>Royal Green Ring</h3>
+        <p class="price">$99.00</p>
+    </div>
+    <div class="product-card">
+        <img src="images/Sapphire earrings.png">
+        <h3>Sapphire Stud Earrings</h3>
+        <p class="price">$89.00</p>
+    </div>
+    <div class="product-card">
+        <img src="images/Ruby necklace.png">
+        <h3>Ruby Pendant Necklace</h3>
+        <p class="price">$130.00</p>
+    </div>
+    <div class="product-card">
+        <img src="images/Amethyst ring.png">
+        <h3>Amethyst Cocktail Ring</h3>
+        <p class="price">$110.00</p>
+    </div>
+</section>
+   <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Shop</h3>
+                <a href="products.html">All Jewelry</a>
+                <a href="products.html">Bracelets</a>
+                <a href="products.html">Earrings</a>
+                <a href="products.html">Necklaces</a>
+                <a href="products.html">Rings</a>
+            </div>
+            <div class="footer-column">
+                <h3>Resources</h3>
+                <a href="support.html">Shipping</a>
+                <a href="support.html">FAQ</a>
+                <a href="support.html">Size Guide</a>
+                <a href="support.html">Check Order Status</a>
+            </div>
+            <div class="footer-middle">
+                <div class="footer-logo">GEMERALD</div>
+                <p>© All Rights Reserved. 2025 Gemerald</p>
+            </div>
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <a href="about.html">About Gemerald</a>
+                <a href="about.html">Store Finder</a>
+                <a href="about.html">Site Map</a>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <a href="contact.html">Social Media</a>
+                <a href="contact.html">Location</a>
+                <a href="contact.html">Email Form</a>
+                <a href="contact.html">Customer Services</a>
+            </div>
+        </div>
+        <div class="socials">
+            <a href="#"><img src="icons/facebook.png" alt=""></a>
+            <a href="#"><img src="icons/instagram.png" alt=""></a>
+            <a href="#"><img src="icons/twitter.png" alt=""></a>
+            <a href="#"><img src="icons/pinterest.png" alt=""></a>
+        </div>
+    </footer>
+ <script>
+    (function(){
+        const hamburger = document.getElementById('hamburger');
+        const dropdown = document.getElementById('dropdown-nav');
+
+        // Toggle by click
+        hamburger.addEventListener('click', () => {
+            const expanded = hamburger.classList.toggle('active');
+            // use aria-expanded and hidden attribute for accessibility
+            hamburger.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+            if (dropdown.classList.toggle('open')) {
+                dropdown.hidden = false;
+            } else {
+                // add small timeout for smoother collapse if desired (keeps instantly hidden)
+                dropdown.hidden = true;
+            }
+        });
+        // Allow Enter / Space to toggle when hamburger focused
+        hamburger.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                hamburger.click();
+            }
+        });
+    })();
+    </script>
+</body>
+</html>
